@@ -1,0 +1,66 @@
+[
+  {
+    "ContainingType": "MealDBWebApi.Controllers.MealController",
+    "Method": "GetByAreaName",
+    "RelativePath": "api/Meal/area/{area}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "area",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MealDBWebApi.Controllers.MealController",
+    "Method": "GetByCategoryAsync",
+    "RelativePath": "api/Meal/category/{category}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "category",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MealDBWebApi.Controllers.MealController",
+    "Method": "GetByFirstCharacterAsync",
+    "RelativePath": "api/Meal/firstCharacter/{c}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "c",
+        "Type": "System.Char",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MealDBWebApi.Controllers.MealController",
+    "Method": "GetByNameAsync",
+    "RelativePath": "api/Meal/name/{name}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

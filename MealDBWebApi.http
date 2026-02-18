@@ -1,0 +1,6 @@
+@MealDBWebApi_HostAddress = http://localhost:5180
+
+GET {{MealDBWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
